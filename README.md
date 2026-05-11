@@ -16,6 +16,7 @@
 git clone <your-repo>
 cd viralscope-ai
 npm install
+cp .env.example .env.local   # Windows: copy .env.example .env.local
 ```
 
 ---
